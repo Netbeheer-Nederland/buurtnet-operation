@@ -1,0 +1,3 @@
+= Buurtnet Operation (OP)
+
+Information model for the buurtnet-operation data product.
